@@ -71,7 +71,7 @@ Basic steps (a parent should help, since it may need billing info):
 2. Create a free account on Render.com
 3. Connect it to your GitHub project
 4. In Render's settings, add your `.env` values as "Environment Variables" (same names: ADMIN_EMAIL, ADMIN_PASSWORD, GMAIL_USER, GMAIL_APP_PASSWORD)
-5. Click Deploy!
+
 
 Render will give you a real website link like `https://your-app-name.onrender.com` that anyone can visit.
 
