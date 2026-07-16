@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>VR Rental - Sign In</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>🥽 VR Rental Admin</h1>
+    <p style="color:#666; font-size:14px;">Sign in to manage rental requests</p>
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="you@example.com">
+
+    <label>Password</label>
+    <input type="password" id="password" placeholder="••••••••">
+
+    <button onclick="login()">Sign In</button>
+    <p id="msg" class="error"></p>
+
+    <p style="margin-top:20px; font-size:13px; text-align:center;">
+      Not an admin? <a href="request.html">Request a VR trial as a customer →</a>
+    </p>
+  </div>
+
+  <script>
+    async function login() {
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      const msg = document.getElementById('msg');
+      msg.textContent = '';
+
+      const res = await fetch('/api/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password })
+      });
+      const data = await res.json();
+
+      if (data.success) {
+        sessionStorage.setItem('loggedIn', 'true');
+        window.location.href = 'dashboard.html';
+      } else {
+        msg.textContent = data.message || 'Login failed';
+      }
+    }
+
+    // Let pressing Enter submit the form
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Enter') login();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "vr-rental-app",
+  "version": "1.0.0",
+  "description": "VR headset rental app with sign-in, negotiation bot, and admin dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.13"
+  }
+}

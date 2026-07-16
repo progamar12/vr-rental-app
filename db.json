@@ -1,0 +1,235 @@
+{
+  "requests": [
+    {
+      "id": "1784179953747",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "2000",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:32:33.747Z",
+      "trialEndsAt": "2026-08-15T05:32:33.747Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784179954446",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "2000",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:32:34.446Z",
+      "trialEndsAt": "2026-08-15T05:32:34.446Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784179960478",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "2000",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:32:40.478Z",
+      "trialEndsAt": "2026-08-15T05:32:40.478Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784179961429",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "2000",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:32:41.429Z",
+      "trialEndsAt": "2026-08-15T05:32:41.429Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784179962129",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "2000",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:32:42.129Z",
+      "trialEndsAt": "2026-08-15T05:32:42.129Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784179981049",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "9999999",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:33:01.049Z",
+      "trialEndsAt": "2026-08-15T05:33:01.049Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784179981963",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "9999999",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:33:01.963Z",
+      "trialEndsAt": "2026-08-15T05:33:01.963Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784179982694",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "9999999",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:33:02.694Z",
+      "trialEndsAt": "2026-08-15T05:33:02.694Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784179991897",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "9999999",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:33:11.897Z",
+      "trialEndsAt": "2026-08-15T05:33:11.897Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784180004677",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "500",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:33:24.677Z",
+      "trialEndsAt": "2026-08-15T05:33:24.677Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    },
+    {
+      "id": "1784180005662",
+      "name": "Ivaan yadav",
+      "email": "ivaan.yadv@gmail.com",
+      "phone": "6693079963",
+      "clothesSize": "Medium",
+      "motionSickness": "No",
+      "photoEpilepsy": "No",
+      "product": "Headset + Vibration Suit",
+      "offer": "500",
+      "status": "pending",
+      "createdAt": "2026-07-16T05:33:25.662Z",
+      "trialEndsAt": "2026-08-15T05:33:25.662Z",
+      "finalPrice": 500,
+      "plan": null,
+      "negotiation": {
+        "accepted": true,
+        "finalPrice": 500,
+        "message": "Deal! We'll do it for $500."
+      }
+    }
+  ]
+}

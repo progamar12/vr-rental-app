@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card wide-card">
+    <button class="logout" onclick="logout()">Log Out</button>
+    <h1>📊 Admin Dashboard</h1>
+
+    <div class="stats">
+      <div class="stat-box"><div class="num" id="pendingCount">0</div><div class="lbl">Pending Requests</div></div>
+      <div class="stat-box"><div class="num" id="activeCount">0</div><div class="lbl">Active Rentals</div></div>
+      <div class="stat-box"><div class="num" id="returnSoonCount">0</div><div class="lbl">Returns Due in 7 Days</div></div>
+    </div>
+
+    <div class="section">
+      <h2>Pending Requests</h2>
+      <table id="pendingTable">
+        <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Size</th><th>Motion Sick?</th><th>Offer</th><th>Action</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>Active Rentals</h2>
+      <table id="activeTable">
+        <thead><tr><th>Name</th><th>Email</th><th>Plan</th><th>Price</th><th>Trial Ends</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <h2>Returned</h2>
+      <table id="returnedTable">
+        <thead><tr><th>Name</th><th>Email</th><th>Plan</th><th>Price</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    if (sessionStorage.getItem('loggedIn') !== 'true') {
+      window.location.href = 'index.html';
+    }
+    function logout() {
+      sessionStorage.removeItem('loggedIn');
+      window.location.href = 'index.html';
+    }
+
+    async function loadDashboard() {
+      const res = await fetch('/api/requests');
+      const requests = await res.json();
+
+      const pending = requests.filter(r => r.status === 'pending');
+      const active = requests.filter(r => r.status === 'active');
+      const returned = requests.filter(r => r.status === 'returned');
+
+      document.getElementById('pendingCount').textContent = pending.length;
+      document.getElementById('activeCount').textContent = active.length;
+
+      const soon = active.filter(r => {
+        const days = (new Date(r.trialEndsAt) - new Date()) / (1000*60*60*24);
+        return days <= 7;
+      });
+      document.getElementById('returnSoonCount').textContent = soon.length;
+
+      const pendingBody = document.querySelector('#pendingTable tbody');
+      pendingBody.innerHTML = pending.map(r => `
+        <tr>
+          <td>${r.name}</td><td>${r.email}</td><td>${r.phone}</td>
+          <td>${r.clothesSize}</td><td>${r.motionSickness}</td>
+          <td>$${r.finalPrice ?? r.offer}</td>
+          <td>
+            <button class="small-btn" onclick="accept('${r.id}','rent')">Accept (Rent $100/mo)</button>
+            <button class="small-btn" onclick="accept('${r.id}','buy')">Accept (Buy $500)</button>
+          </td>
+        </tr>`).join('');
+
+      const activeBody = document.querySelector('#activeTable tbody');
+      activeBody.innerHTML = active.map(r => `
+        <tr>
+          <td>${r.name}</td><td>${r.email}</td><td>${r.plan}</td>
+          <td>$${r.finalPrice}</td>
+          <td>${new Date(r.trialEndsAt).toDateString()}</td>
+          <td><span class="badge active">active</span></td>
+          <td><button class="small-btn" onclick="markReturned('${r.id}')">Mark Returned</button></td>
+        </tr>`).join('');
+
+      const returnedBody = document.querySelector('#returnedTable tbody');
+      returnedBody.innerHTML = returned.map(r => `
+        <tr><td>${r.name}</td><td>${r.email}</td><td>${r.plan}</td><td>$${r.finalPrice}</td></tr>
+      `).join('');
+    }
+
+    async function accept(id, plan) {
+      await fetch(`/api/requests/${id}/accept`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ plan })
+      });
+      loadDashboard();
+    }
+
+    async function markReturned(id) {
+      await fetch(`/api/requests/${id}/return`, { method: 'POST' });
+      loadDashboard();
+    }
+
+    loadDashboard();
+    setInterval(loadDashboard, 5000); // auto-refresh every 5 seconds
+  </script>
+</body>
+</html>

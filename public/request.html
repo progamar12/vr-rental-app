@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Request VR Trial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>🥽 Try Our VR Headset + Suit</h1>
+    <p style="color:#666; font-size:14px;">30-day free trial. Fill out your details below.</p>
+
+    <label>Full Name</label>
+    <input type="text" id="name">
+
+    <label>Email</label>
+    <input type="email" id="email">
+
+    <label>Phone Number</label>
+    <input type="tel" id="phone">
+
+    <label>Clothes Size (for the suit)</label>
+    <select id="clothesSize">
+      <option>Small</option>
+      <option>Medium</option>
+      <option>Large</option>
+      <option>X-Large</option>
+    </select>
+
+    <label>Do you get motion sickness?</label>
+    <select id="motionSickness">
+      <option>No</option>
+      <option>Sometimes</option>
+      <option>Yes</option>
+    </select>
+
+    <label>Do you have photosensitive epilepsy?</label>
+    <select id="photoEpilepsy">
+      <option>No</option>
+      <option>Yes</option>
+    </select>
+
+    <label>Your Price Offer ($)</label>
+    <input type="number" id="offer" placeholder="e.g. 400">
+
+    <button onclick="submitRequest()">Submit Request</button>
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    async function submitRequest() {
+      const payload = {
+        name: document.getElementById('name').value,
+        email: document.getElementById('email').value,
+        phone: document.getElementById('phone').value,
+        clothesSize: document.getElementById('clothesSize').value,
+        motionSickness: document.getElementById('motionSickness').value,
+        photoEpilepsy: document.getElementById('photoEpilepsy').value,
+        offer: document.getElementById('offer').value
+      };
+
+      const res = await fetch('/api/request', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const data = await res.json();
+      const msg = document.getElementById('msg');
+
+      if (data.negotiation.accepted) {
+        msg.className = 'success';
+        msg.textContent = data.negotiation.message + ' An admin will confirm and email you shortly.';
+      } else {
+        msg.className = 'error';
+        msg.textContent = data.negotiation.message;
+      }
+    }
+  </script>
+</body>
+</html>

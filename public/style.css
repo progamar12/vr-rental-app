@@ -1,0 +1,110 @@
+* { box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #1e1b4b, #4c1d95);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+.wide-card {
+  max-width: 1000px;
+}
+h1 {
+  margin-top: 0;
+  color: #4c1d95;
+  font-size: 24px;
+}
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+button {
+  margin-top: 22px;
+  width: 100%;
+  padding: 12px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { background: #6d28d9; }
+.error { color: #dc2626; font-size: 14px; margin-top: 10px; }
+.success { color: #16a34a; font-size: 14px; margin-top: 10px; }
+.section {
+  margin-top: 20px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 13px;
+}
+th, td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+th { background: #f3f4f6; }
+.badge {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge.pending { background: #fef3c7; color: #92400e; }
+.badge.active { background: #d1fae5; color: #065f46; }
+.badge.returned { background: #e5e7eb; color: #374151; }
+.stats {
+  display: flex;
+  gap: 16px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+.stat-box {
+  flex: 1;
+  min-width: 140px;
+  background: #f9fafb;
+  padding: 16px;
+  border-radius: 10px;
+  text-align: center;
+}
+.stat-box .num { font-size: 28px; font-weight: 700; color: #7c3aed; }
+.stat-box .lbl { font-size: 13px; color: #666; }
+.small-btn {
+  width: auto;
+  padding: 6px 12px;
+  font-size: 12px;
+  margin: 2px;
+}
+.logout {
+  float: right;
+  width: auto;
+  background: #ef4444;
+  padding: 6px 14px;
+  font-size: 13px;
+}
